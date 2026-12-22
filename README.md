@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm Syed Murtaza, a first year engineering student @Mcmaster aspiring for electrical engineering. I code stuff and yeah
 <!--
 **syalimurtaza8-tech/syalimurtaza8-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
